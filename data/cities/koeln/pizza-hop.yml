@@ -6,5 +6,5 @@ city: Köln
 street: "Johannisstraße"
 housenumber: 77
 phone: "+49 221 29999727"
-opening_hours: "Mo-Sa 11:00-22:00; Su 11:00-21:00"
+opening_hours: "Mo-Su,PH 11:00-22:00"
 website: "https://pizzahop.de"
