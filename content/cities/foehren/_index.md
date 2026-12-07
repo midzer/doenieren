@@ -1,4 +1,0 @@
----
-title: Föhren
-url: /foehren/
----	

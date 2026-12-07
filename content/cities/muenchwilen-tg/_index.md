@@ -1,4 +1,4 @@
 ---
-title: Münchwilen (TG)
+title: Münchwilen TG
 url: /muenchwilen-tg/
 ---	

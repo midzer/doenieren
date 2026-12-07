@@ -1,0 +1,4 @@
+---
+title: Oensingen
+url: /oensingen/
+---	
